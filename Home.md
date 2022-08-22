@@ -4,7 +4,7 @@
 
 ## Links
 ### To understand the technologies used:
-* Similar project (further to explain the concept of this project with hardware): https://www.hackster.io/mokxf16/smart-garden-raspberry-pi-arduino-65c7b7
+* Similar project (to further explain the concept of this project with hardware): https://www.hackster.io/mokxf16/smart-garden-raspberry-pi-arduino-65c7b7
 * Django, CRUD, and Angular: https://www.youtube.com/watch?v=z_H-oxQVsPw&t=1698s
 * Raspberry Pi with Docker: https://www.youtube.com/watch?v=bKq7eojztAE
 * Git/GitHub video: https://www.youtube.com/watch?v=SWYqp7iY_Tc
@@ -17,11 +17,10 @@ https://www.youtube.com/watch?v=FFvphHyD9Mg&list=PLsNJzErVhE4Kz_N9ISTSUsHizAJi83
 * Django Installation: https://www.django-rest-framework.org/#installation
 * Django REST Framework Quickstart (to play around with Django): https://www.django-rest-framework.org/tutorial/quickstart/
 * Backend repo shows Arudino and Docker set up: https://github.com/paxman101/sustainableGardenBackend#sustainable-garden-backend
-* Google Colab Doc for setting up Raspberry Pi: https://colab.research.google.com/drive/1M2QZ9IjQE_ujCVMDHggCjVjWQyai033K?usp=sharing
+* Google Colab Doc for setting up Raspberry Pi + Docker for Raspberry Pi: https://colab.research.google.com/drive/1M2QZ9IjQE_ujCVMDHggCjVjWQyai033K?usp=sharing
   * Raspberry Pi Imager: https://www.youtube.com/watch?v=ntaXWS8Lk34
   * Raspberry Pi Documentation: https://www.raspberrypi.com/documentation/computers/remote-access.html
 * Docker for Windows and Mac systems: https://docs.docker.com/get-started/
-* Docker for Raspberry Pi: https://docs.docker.com/engine/install/debian/#install-using-the-convenience-script
 * VS Code: https://code.visualstudio.com/
 * Useful VS Code Extensions:
   * Docker: https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker
