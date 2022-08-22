@@ -9,6 +9,7 @@ https://youtu.be/zKSSpTI-hN8
 * Raspberry Pi with Docker: https://www.youtube.com/watch?v=bKq7eojztAE
 * Git/GitHub video: https://www.youtube.com/watch?v=SWYqp7iY_Tc
 * Useful docs Jose referenced (Discord message link, make sure you joined Discord!): https://discord.com/channels/766762936059297792/891015600867000410/905617901946540082
+* LucidChart for flowchart creation: https://www.lucidchart.com/
 
 ### Full Stack Development with Angular and Django
 https://www.youtube.com/watch?v=FFvphHyD9Mg&list=PLsNJzErVhE4Kz_N9ISTSUsHizAJi83-Tj
